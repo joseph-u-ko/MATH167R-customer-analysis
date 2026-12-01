@@ -20,18 +20,15 @@ The allocation in `output/marketing_budget_allocation.csv` uses a strategic scor
 
 ### Required budget table
 
-After running `analysis.R`, use `output/marketing_budget_allocation.csv` for the completed numerical table. It contains:
+The budget table follows the required Section 7.3 format:
 
-| Required field | Meaning |
-|---|---|
-| Segment | Evidence-based segment label |
-| Customers | Number of households in the segment |
-| Predicted return rate | Mean predicted probability from logistic regression |
-| Value measure | Mean feature-period spending |
-| Marketing action | Recommended action for the segment |
-| Allocation | Dollar allocation |
-| Percent of budget | Allocation divided by $1,000,000 |
-| Justification | Reason for the allocation |
+| Segment | Customers | Predicted return rate | Value measure | Marketing action | Allocation | Percent of budget | Justification |
+|---|---:|---:|---:|---|---:|---:|---|
+| High-value customers at risk | 755 | 98.9% | $161.32 | Targeted win-back campaign with incremental-sales test | $556,000 | 55.6% | Highest combined value, growth, and/or reactivation opportunity |
+| Promotion-driven growth customers | 1,573 | 79.6% | $32.29 | Targeted offer plus cross-category recommendation | $444,000 | 44.4% | Use targeted testing rather than assuming expensive marketing will pay off |
+| **Total** | **2,328** | **85.8% weighted average** | **$74.14 weighted average** | **—** | **$1,000,000** | **100%** | **Complete budget allocation** |
+
+These values come from the generated `marketing_budget_allocation.csv` file. The two-segment result means that the selected k-means solution produced two actionable groups rather than four predefined segments.
 
 The allocations are rounded to the nearest $1,000 and corrected so that the total is exactly $1,000,000 and 100% of the budget.
 

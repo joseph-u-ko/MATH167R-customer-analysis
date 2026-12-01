@@ -106,53 +106,64 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 <section id="required-budget-table" class="level3">
 <h3 class="anchored" data-anchor-id="required-budget-table">Required budget table</h3>
-<p>After running <code>analysis.R</code>, use <code>output/marketing_budget_allocation.csv</code> for the completed numerical table. It contains:</p>
+<p>The budget table follows the required Section 7.3 format:</p>
 <table class="caption-top table">
 <colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
+<col style="width: 10%">
+<col style="width: 13%">
+<col style="width: 13%">
+<col style="width: 13%">
+<col style="width: 10%">
+<col style="width: 13%">
+<col style="width: 13%">
+<col style="width: 10%">
 </colgroup>
 <thead>
 <tr class="header">
-<th>Required field</th>
-<th>Meaning</th>
+<th>Segment</th>
+<th style="text-align: right;">Customers</th>
+<th style="text-align: right;">Predicted return rate</th>
+<th style="text-align: right;">Value measure</th>
+<th>Marketing action</th>
+<th style="text-align: right;">Allocation</th>
+<th style="text-align: right;">Percent of budget</th>
+<th>Justification</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Segment</td>
-<td>Evidence-based segment label</td>
+<td>High-value customers at risk</td>
+<td style="text-align: right;">755</td>
+<td style="text-align: right;">98.9%</td>
+<td style="text-align: right;">$161.32</td>
+<td>Targeted win-back campaign with incremental-sales test</td>
+<td style="text-align: right;">$556,000</td>
+<td style="text-align: right;">55.6%</td>
+<td>Highest combined value, growth, and/or reactivation opportunity</td>
 </tr>
 <tr class="even">
-<td>Customers</td>
-<td>Number of households in the segment</td>
+<td>Promotion-driven growth customers</td>
+<td style="text-align: right;">1,573</td>
+<td style="text-align: right;">79.6%</td>
+<td style="text-align: right;">$32.29</td>
+<td>Targeted offer plus cross-category recommendation</td>
+<td style="text-align: right;">$444,000</td>
+<td style="text-align: right;">44.4%</td>
+<td>Use targeted testing rather than assuming expensive marketing will pay off</td>
 </tr>
 <tr class="odd">
-<td>Predicted return rate</td>
-<td>Mean predicted probability from logistic regression</td>
-</tr>
-<tr class="even">
-<td>Value measure</td>
-<td>Mean feature-period spending</td>
-</tr>
-<tr class="odd">
-<td>Marketing action</td>
-<td>Recommended action for the segment</td>
-</tr>
-<tr class="even">
-<td>Allocation</td>
-<td>Dollar allocation</td>
-</tr>
-<tr class="odd">
-<td>Percent of budget</td>
-<td>Allocation divided by $1,000,000</td>
-</tr>
-<tr class="even">
-<td>Justification</td>
-<td>Reason for the allocation</td>
+<td><strong>Total</strong></td>
+<td style="text-align: right;"><strong>2,328</strong></td>
+<td style="text-align: right;"><strong>85.8% weighted average</strong></td>
+<td style="text-align: right;"><strong>$74.14 weighted average</strong></td>
+<td><strong>—</strong></td>
+<td style="text-align: right;"><strong>$1,000,000</strong></td>
+<td style="text-align: right;"><strong>100%</strong></td>
+<td><strong>Complete budget allocation</strong></td>
 </tr>
 </tbody>
 </table>
+<p>These values come from the generated <code>marketing_budget_allocation.csv</code> file. The two-segment result means that the selected k-means solution produced two actionable groups rather than four predefined segments.</p>
 <p>The allocations are rounded to the nearest $1,000 and corrected so that the total is exactly $1,000,000 and 100% of the budget.</p>
 </section>
 <section id="why-the-highest-return-group-may-not-receive-the-most-money" class="level3">
