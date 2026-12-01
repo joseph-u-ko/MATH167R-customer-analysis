@@ -1,0 +1,6 @@
+quantity,value
+Feature-period transactions,55853
+Holdout-period transactions,19124
+Households with feature-period purchases,2328
+Households retained in holdout period,1996
+Households in customer-level data set,2328

@@ -1,0 +1,2 @@
+cutoff,accuracy,sensitivity,specificity,precision,true_positives,true_negatives,false_positives,false_negatives,roc_auc
+0.5,0.8625429553264605,0.9719438877755511,0.20481927710843373,0.8802177858439202,485,17,66,14,0.8185527681869763

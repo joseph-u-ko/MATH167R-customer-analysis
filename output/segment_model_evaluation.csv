@@ -1,0 +1,3 @@
+cluster,segment,customers,predicted_return_rate,observed_return_rate
+1,High-value customers at risk,193,0.9877714475686424,0.9740932642487047
+2,Promotion-driven growth customers,389,0.7989786828172021,0.7994858611825193

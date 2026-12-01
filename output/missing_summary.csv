@@ -1,0 +1,17 @@
+variable,missing_values
+household_id,0
+last_purchase_date,0
+recency,0
+frequency,0
+monetary,0
+avg_basket,0
+product_diversity,0
+category_count,0
+age,1527
+income,1527
+home_ownership,1760
+marital_status,1664
+household_size,1527
+household_comp,1527
+kids_count,1527
+retained,0
